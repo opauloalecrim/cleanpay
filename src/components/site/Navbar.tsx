@@ -58,12 +58,6 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-2">
-          <a
-            href="#contato"
-            className="hidden rounded-full border border-border bg-primary/90 px-4 py-2 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-primary hover:shadow-[0_0_40px_-10px_var(--color-glow)] md:inline-flex"
-          >
-            Entrar em Contato
-          </a>
           <button
             type="button"
             aria-label={open ? "Fechar menu" : "Abrir menu"}
@@ -89,13 +83,6 @@ export function Navbar() {
                 {l.label}
               </a>
             ))}
-            <a
-              href="#contato"
-              onClick={() => setOpen(false)}
-              className="mt-1 inline-flex justify-center rounded-full bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground"
-            >
-              Entrar em Contato
-            </a>
           </div>
         </div>
       ) : null}

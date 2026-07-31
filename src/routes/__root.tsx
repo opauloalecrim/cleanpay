@@ -84,6 +84,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Gestão profissional de influenciadores e campanhas." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "CleanPay" },
+      { name: "twitter:description", content: "Gestão profissional de influenciadores e campanhas." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d97bee8a-5623-464e-a30c-e8f1093a5b83/id-preview-2048122a--6fc10791-91fb-408e-bcac-405ac2724d92.lovable.app-1785541412383.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d97bee8a-5623-464e-a30c-e8f1093a5b83/id-preview-2048122a--6fc10791-91fb-408e-bcac-405ac2724d92.lovable.app-1785541412383.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

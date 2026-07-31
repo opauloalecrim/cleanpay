@@ -41,26 +41,6 @@ export function Hero() {
             Conectamos criadores de conteúdo às melhores oportunidades através de estratégia,
             gestão comercial e relacionamento com marcas.
           </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.24, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-10 flex flex-wrap gap-3"
-          >
-            <a
-              href="#contato"
-              className="rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_60px_-15px_var(--color-glow)]"
-            >
-              Entrar em Contato
-            </a>
-            <a
-              href="#servicos"
-              className="rounded-full border border-border bg-surface/50 px-6 py-3 text-sm font-medium text-foreground transition-all duration-300 hover:scale-[1.02] hover:bg-surface"
-            >
-              Conhecer nossos serviços
-            </a>
-          </motion.div>
         </div>
 
         <motion.div

@@ -20,12 +20,6 @@ export function FinalCta() {
             Conte com uma gestão preparada para conectar criadores e marcas com método e
             resultado.
           </p>
-          <a
-            href="https://wa.me/5500000000000"
-            className="mt-10 inline-flex rounded-full bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_70px_-15px_var(--color-glow)]"
-          >
-            Entrar em Contato
-          </a>
         </Reveal>
       </div>
     </section>

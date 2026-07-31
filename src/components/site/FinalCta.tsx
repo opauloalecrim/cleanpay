@@ -17,7 +17,8 @@ export function FinalCta() {
             Vamos construir sua próxima parceria?
           </h2>
           <p className="mx-auto mt-5 max-w-lg text-base text-muted-foreground">
-            Conte com uma gestão preparada para conectar criadores e marcas com method e resultado.
+            Conte com uma gestão preparada para conectar criadores e marcas com método e
+            resultado.
           </p>
           <a
             href="https://wa.me/5500000000000"
